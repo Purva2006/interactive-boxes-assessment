@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YAY! It’s BOGO</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <h2><span>YAY! It’s BOGO</span></h2>
+
+    <!-- Box 1  -->
+    <div class="box" onclick="selectBox(1)">
+      <label for="unit1" class="unit-label">
+        <div class="unit-row">
+          <div class="unit-left">
+            <input type="radio" name="unit" id="unit1">
+            <div class="unit-info">
+              <strong>1 Unit</strong>
+              <small class="standard-price">Standard Price</small>
+            </div>
+            <span class="discount2">10% Off</span>
+          </div>
+          <div class="price">
+            <p>$10.00 USD</p>
+            <del>$24.00 USD</del>
+          </div>
+        </div>
+
+        <!-- Size & Color Options -->
+        <div class="options" id="options1">
+          <div class="option-row">
+            <span>#1</span>
+            <div class="select-group">
+              <label>Size</label>
+              <select onchange="changeSize(this, 1)">
+                <option value="Size">Size</option>
+                <option>S</option>
+                <option>M</option>
+                <option>L</option>
+              </select>
+            </div>
+            <div class="select-group">
+              <label>Color</label>
+              <select onchange="changeColor(this, 1)">
+                <option value="Colour">Colour</option>
+                <option value="Black">Black</option>
+                <option value="Green">Green</option>
+                <option value="Pink">Pink</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="option-row">
+            <span>#2</span>
+            <div class="select-group">
+              <select onchange="changeSize(this, 1)">
+                <option value="Size">Size</option>
+                <option>S</option>
+                <option>M</option>
+                <option>L</option>
+              </select>
+            </div>
+            <div class="select-group">
+                <select onchange="changeColor(this, 1)">
+                    <option value="Colour">Colour</option>
+                    <option value="Black">Black</option>
+                    <option value="Green">Green</option>
+                    <option value="Pink">Pink</option>
+                  </select>
+            </div>
+          </div>
+        </div>
+      </label>
+    </div>
+
+    <!-- Box 2 -->
+    <div class="box" onclick="selectBox(2)">
+      <label for="unit2" class="unit-label">
+        <div class="most-popular">MOST POPULAR</div>
+        <div class="unit-row">
+          <div class="unit-left">
+            <input type="radio" name="unit" id="unit2">
+            <strong>2 Unit</strong>
+            <span class="discount">20% Off</span>
+          </div>
+          <div class="price">
+            <p>$18.00 USD</p>
+            <del>$24.00 USD</del>
+          </div>
+        </div>
+
+        <div class="options" id="options2">
+          <div class="option-row">
+            <span>#1</span>
+            <div class="select-group">
+              <label>Size</label>
+              <select onchange="changeSize(this, 2)">
+                <option value="Size">Size</option>
+                <option>S</option>
+                <option>M</option>
+                <option>L</option>
+              </select>
+            </div>
+            <div class="select-group">
+              <label>Color</label>
+              <select onchange="changeColor(this, 2)">
+                <option value="Colour">Colour</option>
+                <option value="Black">Black</option>
+                <option value="Green">Green</option>
+                <option value="Pink">Pink</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="option-row">
+            <span>#2</span>
+            <div class="select-group">
+             
+              <select onchange="changeSize(this, 2)">
+                <option value="Size">Size</option>
+                <option>S</option>
+                <option>M</option>
+                <option>L</option>
+              </select>
+            </div>
+            <div class="select-group">
+              
+                <select onchange="changeColor(this, 2)">
+                    <option value="Colour">Colour</option>
+                    <option value="Black">Black</option>
+                    <option value="Green">Green</option>
+                    <option value="Pink">Pink</option>
+                  </select>
+            </div>
+          </div>
+        </div>
+      </label>
+    </div>
+
+    <!-- Box 3 -->
+    <div class="box" onclick="selectBox(3)">
+      <label for="unit3" class="unit-label">
+        <div class="unit-row">
+          <div class="unit-left">
+            <input type="radio" name="unit" id="unit3">
+            <strong>3 Unit</strong>
+            <span class="discount">30% Off</span>
+          </div>
+          <div class="price">
+            <p>$24.00 USD</p>
+            <del>$24.00 USD</del>
+          </div>
+        </div>
+
+        <div class="options" id="options3">
+          <div class="option-row">
+            <span>#1</span>
+            <div class="select-group">
+              <label>Size</label>
+              <select onchange="changeSize(this, 3)">
+                <option value="Size">Size</option>
+                <option>S</option>
+                <option>M</option>
+                <option>L</option>
+              </select>
+            </div>
+            <div class="select-group">
+              <label>Color</label>
+              <select onchange="changeColor(this, 3)">
+                <option value="Colour">Colour</option>
+                <option value="Black">Black</option>
+                <option value="Green">Green</option>
+                <option value="Pink">Pink</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="option-row">
+            <span>#2</span>
+            <div class="select-group">
+            
+              <select onchange="changeSize(this, 3)">
+                <option value="Size">Size</option>
+                <option>S</option>
+                <option>M</option>
+                <option>L</option>
+              </select>
+            </div>
+            <div class="select-group">
+             
+                <select onchange="changeColor(this, 3)">
+                    <option value="Colour">Colour</option>
+                    <option value="Black">Black</option>
+                    <option value="Green">Green</option>
+                    <option value="Pink">Pink</option>
+                  </select>
+            </div>
+          </div>
+        </div>
+      </label>
+    </div>
+
+    <div class="footer">
+      <p class="free-delivery">Free Delivery</p>
+      <p class="total">Total : <span id="totalPrice">$18.00 USD</span></p>
+    </div>
+
+    <button class="add-cart">
+      <span>+</span> Add to Cart
+    </button>
+    <p class="powered">@ Powered by Pumper</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
